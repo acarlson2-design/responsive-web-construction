@@ -185,6 +185,11 @@ h3 {
     
 }
 
+.feature-box {
+    display: flex;
+    flex-direction: column-reverse;
+    
+}
 
 
 
