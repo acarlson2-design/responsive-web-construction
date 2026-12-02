@@ -23,6 +23,16 @@ h3 {
     color: white;
 }
 
+caption {
+    color: white;
+}
+
+h4 {
+    color: white;
+}
+
+
+
 
 
 
@@ -187,8 +197,22 @@ h3 {
 
 .feature-box {
     display: flex;
-    flex-direction: column-reverse;
+    flex-direction: column;
+    margin-top: 60px;
+    background-color: #212a36;
+
+}
+
+.feature-image img {
+    width: 100%;
+    height: auto; 
     
+
+}
+
+.feature-text h4 {
+
+    font-size: 30px;
 }
 
 
