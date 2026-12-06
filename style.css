@@ -2,8 +2,7 @@
 body {
     background-color: #505965;
     font-family: Arial, Helvetica, sans-serif;
-
-}
+    }
 
 h1 {
     color: white;
@@ -29,7 +28,16 @@ caption {
 
 h4 {
     color: white;
+    font-size: 30px;
 }
+
+h4, h5, h6, h7, h8, h9 {
+    color: white;
+    font-size: 30px;
+}
+
+
+
 
 
 
@@ -200,12 +208,15 @@ h4 {
     flex-direction: column;
     margin-top: 60px;
     background-color: #212a36;
-
+    width: 100%;
+    
+   
 }
 
 .feature-image img {
     width: 100%;
     height: auto; 
+    padding: 0;
     
 
 }
@@ -213,8 +224,15 @@ h4 {
 .feature-text h4 {
 
     font-size: 30px; 
+    padding-left: 10px;
 }
 
+.feature-text p {
+    font-size: 14px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 20px;
+}
 
 
 .feature-button {
@@ -227,6 +245,7 @@ h4 {
     align-items: center;
     margin-top: 20px;
     margin-bottom: 40px;
+    margin-left: 10px;
 }
 
 .feature-button a {
@@ -234,6 +253,42 @@ h4 {
     text-decoration: none;
     font-weight: bold;
    
+}
+
+.after-button-section {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.after-button-section p {
+    font-size: 20px;
+}
+
+.video-section{
+    background-color: #212a36;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.video {
+    width: 100%;
+    height: auto;
+    padding-top: 30px;
+}
+
+.video-section p {
+    font-size: 20px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+
+.p-caption p {
+    font-size: 14px;
+    padding-bottom: 20px;
+
 }
 
 
