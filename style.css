@@ -268,11 +268,10 @@ h4, h5, h6, h7, h8, h9 {
     font-size: 20px;
 }
 
-.video-section{
+.video-section {
     background-color: #212a36;
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
 }
 
@@ -284,13 +283,21 @@ h4, h5, h6, h7, h8, h9 {
 
 .video-section p {
     font-size: 20px;
-    padding-top: 10px;
-    padding-bottom: 20px;
+    font-size: 14px;
+    display: flex;
+    flex-direction: row;
+}
+
+.video-section h4 {
+    font-size: 18px;
+    font-weight: lighter;
+}
+.video-section h3 {
+    font-size: 18px;
 }
 
 .p-caption p {
-    font-size: 14px;
-    padding-bottom: 20px;
+    font-size: 14px;     
 
 }
 
@@ -393,6 +400,18 @@ footer {
 
 .logo {
     color: white;
+}
+
+.three-boxes {
+    background-color: #505965;
+}
+
+.box-container {
+    background-color: #212a36;
+    width: 300px;
+    height: 300px;
+    display: flex;
+
 }
 
 
