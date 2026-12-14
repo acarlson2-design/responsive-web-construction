@@ -412,14 +412,32 @@ footer {
 
 .three-boxes {
     background-color: #505965;
+    color: white;
 }
 
 .box-container {
     background-color: #212a36;
-    width: 300px;
-    height: 300px;
     display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
 
+}
+
+.box-container p {
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.box-container a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding-top: 10px;
 }
 
 .logo {
@@ -429,6 +447,85 @@ footer {
 .desktop-heading {
     display: none;
 }
+
+.call-to-action-container {
+    background-color: #212a36;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.call-to-action {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+   
+}
+.call-to-action-container img {
+    width: 100%;
+     height: auto;
+}
+
+.call-to-action-button {
+    height: 50px;
+    background-color: white;
+    width: 120px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.call-to-action-container a {
+    color: #212a36;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.portfolio-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.portfolio-container {
+   display: flex;
+    flex-direction: column;
+
+}
+
+.portfolio-images {
+  display: flex;
+  gap: 16px; 
+  overflow-x: auto; 
+  scroll-snap-type: x mandatory; 
+  padding-bottom: 12px; 
+}
+
+.portfolio-image {
+  flex: 0 0 auto;
+  width: 300px; 
+  scroll-snap-align: start;
+}
+
+.portfolio-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px; 
+}
+
+
+
+
+
 
 
 
@@ -619,6 +716,8 @@ p {
     flex-direction: column;
     padding-left: 20px; 
 }
+
+
 
 
 
