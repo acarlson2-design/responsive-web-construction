@@ -266,10 +266,10 @@ h4, h5, h6, h7, h8, h9 {
     justify-content: center;
 }
 
-.video {
+.video-section img {
     width: 100%;
     height: auto;
-    padding-top: 30px;
+   padding: 20px;
 }
 
 .video-section p {
@@ -776,6 +776,14 @@ p {
 .feature-section {
     margin-left: 100px;
     margin-right: 100px;
+}
+
+.video-section img {
+    width: 50%;
+    height: auto;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 30px;
 }
 
 
