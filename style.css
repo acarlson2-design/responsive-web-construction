@@ -786,6 +786,18 @@ p {
     padding-left: 30px;
 }
 
+.portfolio-container {
+    display: flex;
+    flex-direction: row;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+.portfolio-text p {
+    font-size: 24px;
+}
+
 
 
 
