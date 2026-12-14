@@ -225,7 +225,7 @@ h4, h5, h6, h7, h8, h9 {
     font-size: 14px;
     padding-left: 10px;
     padding-right: 10px;
-    padding-bottom: 20px;
+
 }
 
 
@@ -513,6 +513,11 @@ width: 100%;
   border-radius: 8px; 
 }
 
+.after-button-section {
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
 
 
 
@@ -601,6 +606,14 @@ font-size: 14pt;
 margin-right: 200px;
 
 
+}
+
+.feature-box {
+    height: 400px;
+}
+
+.feature-image {
+    width: 100%;
 }
 
 p {
@@ -758,6 +771,11 @@ p {
     text-decoration: none;
     font-weight: bold;
     padding: 10px;
+}
+
+.feature-section {
+    margin-left: 100px;
+    margin-right: 100px;
 }
 
 
