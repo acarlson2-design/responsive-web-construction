@@ -127,16 +127,6 @@ h4, h5, h6, h7, h8, h9 {
 
 }
 
-.blocktext  {
-
-    display: flex;
-    flex-direction: column;
-
-
-
- 
-
-}
 
 .intro-section {
    
@@ -497,7 +487,8 @@ footer {
 
 .portfolio-container {
    display: flex;
-    flex-direction: column;
+flex-direction: column;
+width: 100%;
 
 }
 
